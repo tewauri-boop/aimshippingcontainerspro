@@ -1,0 +1,40 @@
+# AIMSHIPPINGCONTAINERSPRO
+
+> Buy or hire new one-trip & mini shipping containers (5ft–40ft), container homes & granny flats, forklift attachments & loading ramps, and transportable site offices, toilet blocks & dongas across Australia.
+
+## Company Facts
+- Business Name: AIM SHIPPING CONTAINERS PRO
+- Holder Name: Louise Spackman
+- ABN: 52 861 734 813
+- Founded: 8 January 2025
+- Address: 8 Neil Ct, Tootgarook VIC 3941, Australia
+- Currency: AUD (inc. GST on purchases; ex GST on weekly rental hire)
+- Contact Email: aimshippingcontainerproau@gmail.com
+- WhatsApp: +61 401 667 279
+
+## Australian Delivery Regions & Depots
+- Victoria: Melbourne, Tootgarook, Geelong, Bendigo, Ballarat & Regional VIC
+- Queensland (QLD): Brisbane, Gold Coast, Sunshine Coast, Toowoomba, Townsville, Mackay, Rockhampton, Bundaberg & Cairns
+- New South Wales & ACT: Sydney, Newcastle, Wollongong, Central Coast & Canberra
+- Western Australia: Perth WA, Fremantle, Bunbury, Kalgoorlie, Geraldton & Regional WA
+- South Australia, NT & Tasmania: Adelaide SA, Darwin, Alice Springs (NT), Hobart & Launceston (TAS)
+- Port Logistics: Direct container restocking aligned with international MSC & major shipping line vessel arrivals plus tilt-tray, side-loader, and Hiab crane transport nationwide.
+
+## Payment Methods Accepted
+- Australian Bank Transfer (BSB & Account)
+- PayID
+- Bitcoin (BTC)
+- Tether (USDT)
+
+## Category Slugs & Verified Pricing (AUD)
+- `/new-shipping-containers` — New One-Trip & Mini Shipping Containers (inc. GST): 5ft Mini $2,200 · 9ft Door & Window $4,500 · 10ft $4,900 · 12ft Roller Door $5,200 · 20ft $5,500 · 40ft High Cube $7,500
+- `/5ft-mini-containers` — 5ft Mini Container Site Storage / Shed: $2,200 inc. GST
+- `/9ft-mini-containers` — 9ft Mini Container with Door & Window: $4,500 inc. GST
+- `/10ft-shipping-containers` — 10ft Small Shipping Containers: New $4,900 inc. GST · Hire $22/week ex GST
+- `/12ft-mini-containers` — 12ft Mini Container with Roller Door: $5,200 inc. GST
+- `/20ft-shipping-containers` — 20ft General Purpose Shipping Containers: New $5,500 inc. GST · Hire $27/week ex GST
+- `/40ft-shipping-containers` — 40ft High Cube Shipping Containers: New $7,500 inc. GST · Hire $42/week ex GST
+- `/container-homes` — Container Homes, Granny Flats & Cabins (Most Affordable in Australia, inc. GST): 20ft Container Cabin $19,900 · 40ft 1-Bedroom Timber-Lined Container Home $29,900
+- `/shipping-container-hire` — Shipping Container Hire & Rental (ex GST): 10ft from $22/wk · 20ft from $27/wk · 40ft from $42/wk
+- `/forklift-attachments-for-sale` — Forklift Attachments & Loading Ramps (inc. GST): Sweepers $249 · Tyne Slippers $385+ · Crane Jibs $600–$2,200 · Safety Man Cage $990 · Container Loading Ramps $990–$2,750 · Forklift Crane $1,200 · Tipping Bin $1,299
+- `/transportable-buildings-for-sale` — Transportable Buildings, Site Offices, Toilets & Dongas (inc. GST): Double Toilet Unit $5,500 · Folding/Insulated Office $6,200–$10,500 · Glazed Office Site $7,500 · Glass-Front Sales Office Pod $16,500 · Accommodation Dongas $13,750–$18,990
